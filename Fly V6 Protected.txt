@@ -1,3 +1,920 @@
---[[ Fly V6 | Rainbow Neon (Protected) | by D_Thuan ]]
-return(function()
-local _l1l={43,68,109,87,85,89,116,72,82,105,113,100,70,52,50,65,84,78,80,102,77,108,121,101,83,115,75,88,73,49,103,67,122,119,79,86,57,56,98,51,54,120,74,81,118,53,69,114,112,106,104,71,76,107,99,90,48,111,55,47,110,97,117,66};local _I1I={31,67,51,46,149,210,220,247,41,237,196,168,112,69,65,128,173,171,86,229,131,74,246};local _O0O="OfnnYhLrQLkED6JhT0SRjwI5s9thNsRROAmMWsQBhePbF3XhEqHZIoxH4kc0RFKZZbRgiewGpXUL84JpKVEpNW/cNSyHRispEx4CdYsGZFkbZX8cXs86HNfIc2c9fHl8vURJ+LnBXUQXKtpWLXHn34FoWITIFTrxWZNplMvj1o9jP0Tvbi2ySk/jwJyNStb2YIuADhd01inqPedDSOP2O1oxx/bGBTPbMyZl9huMVmVBCCLCMIuPisZoRYZM01ePFxKXRUkQTFtDjOvbCcBts7Ofd3rwCFrWTG1fUomN8WnKh0WCbn6PX3KpYB96eb3yDqLL/6fDeF8qHWgpwFVE5VC+pvy0vD7EqxpStvuimU2pGoigwurypGu4wLo9wTp+pqvulK071oL9fhxO3EZRhuzkC8WiLYlB13bgGHQmIc8l/Ry7Yox7qCJUbtigx+jMeaokeHvaf3dHR1LpbAjpZBNr4H+Q0cmmKBhc2cFbx9wpxddCpF26TtHv23QkTRUvqgXpsGqYWepaUI2xNPPWdvbp7qBgHqf6Kp/qd+OZ1PVtJCpP5nd4r/cNJwqvk8mT5qc5GgUYxe1mIog3Mlm+5kiHwXBYrHZ3XvEtq9/xBvxr3vaxv9ATgCYqO8mg/27wNCEd9WEXYZslZR3tp5dt8dAO49JHfSRKbcp5+75z4AYawbi+iuDnBnqUvscypKi1e5DgY/Lpn0XbMaokdz+EM1f6AdgwNYz7TDPfrc6MjWS961QYjrqArlWcpjS4YiBWvcAyJpKRKOGhTzRh1CUmZ059HQApxNUK34Lvk0eM4tWDPksa3AUxlC03dvBX9GI53oAjfAkc7jiHbub6nI6TPk5088lD8VJMXEpIqnDsf4QVf0v2/AWVCq7vpAu/MX4AGci2ZeiLZJBbGF0Nc6Ia2cPI/o9FbmpAunGEPfST5JLXyc/zzMlIQQuL1jNRlHY3qEImJhWHQvJODyUUEOlB6N8Y0gIHSMvlB2+JNf2OC4SWhcv0TKoJjIOQxFt+2p0CQm6cmAKYsBVhj8qWrBV+6Wz3gGYDnAUbKphqZSHXGMCs+WPAG2EFRgCuIBk1XGAeHtkSXLnFLSNxyky7DX+84b9TV0hwweg7E6PduYf7erKBFkhMcYjd/dyvrE86j58PY7ac7K9s70ADwM+xyqbhr2kLnPMSZNHntcy82lPNpbPZlts8kJW0+WdtHO/TukVRVM2Mk5/KsThMsE+oqTbYBbOdTEoIZVvXObfBXI5KaG84EXShVZtqgLtb4M6zinmBIvLrCnxZZNNAqZ7b25Y9NZJFIzWTR+TejlxQdymE2xtKARNJT75+qFsq8/F1S5jVkr+2DCp9IHO/iAFGQNSYtmXTVHRflBlKjedsaw01Z5mXoz3nPEXIWETPSuxcXePb7Yvk1hWAjgkqFld0f3WnHXUhXkQ3s1dK0OOKYMx2WZHx1eiVRbExyRZkml4RM7yqel46Us70YkKhOzjfRaFp1EdQ0fKxjXgZX2qxCPDtGyoV5GehVg8VqTB79/IH6ldjacH0MQvy8TTUQleFhzjRWesG8CGQkhtFJDlElL8H2I3aSZ+VQz/CAS/UJn0kQq4n8bF7ABXQKmzVvNgbOWuVIGGDDu7/c1+6VK/vGAZ/4RJR8iCmT4WFwsBTn2fdmJXx41IEfjPjn6VwqFdWehzR+Ua78aJPBOfStejpZCHsN0pmo3NO0KwDr4hJpAURjstSNRUTNWeSm909aZ8emlDOP1NEd0cbpZRsVTyndH2XTsRWEDDcWP1dFAj2v3534WPx7/8pZoIAod79cXfZbjaWVOEmGlWs0Mydhk9kk03Kg0wOVFx9mpyJ0tsS9AXOHQWnjEQNWoPAnyVgRFmGm8pOUv6fH6x74CQ/Zzbl8Zrniq4aXgms7oGiOq+U/5SwSqqHyrcA6YPbgYv7ul02Gl6rFbsOjOX43cZEsuoel9GLiil31xE2F98XBsZ56KmY+/A6ezXQK4mqZBHxfFVOrZK7Lr3ElxzSIdhC9gY+QZ0n2KwYRyQIISJhGECgr3SYBcmiF8+IQIGAzRjtDvidrXmMH5tnT220XWwcR5s8bLC/9dDWG6byGlW/SITMjyu9+i+bmQP+6k70ZTl48z4uksp+O02E8kPw4ZUO2pYuiMqczhek23CQY6L1mAaBoSVK8bRjGWxHcr4yFHNzkgIbTneThNzmGxvP4FhCm6Mw84CksoLxq2lG+uZNeaeZV8IvFIu7uMSnjjoli4pAH74jptovPdTirZaNAff5FiSRw1WfGP8AEh5+0QNp95w5Z6caW+d6409EduzYCgeZq8X/xA6bTICOT846r2scKlvNnsOj4hIizxyFRjGc5GpY9wd4/g2mpR4oZfkdBfS/c84oUU28LULB6DnbH8qZ9Kvj0BJKLiK9tAAFyhwxxSftjI4nHf6TIqcSEdyTwVQIB0EXQn8wLXeI5W/Lwi3ll8aK2NimetGrq/E7VVcWSDEYlw14rZo/ddMhG2opTV3nXhrWKmnbCsi1U5CRth5ADcEmVFgkwwxn10msLty3niecsCrj/lO5TufNFlTHXe3CKnOYAZZPX1JswBRYiT+1mSwSsq9v2AzNNSStDJfKb4ESa4JxRuViomrGeV/M1omzfk6OJq/7+aCNtFGZYPhEW7L98K6Vp9jjm6d6MzZf5mUEri1XH91Q1x5tUsFAoQma9099wZlMV2VZeEg5/CWNHNrQWcvUgB39CGrGytkvZljDoEJGotTvdOq+tKulniUDYz7DyILVptt0kuVCVuujg3UybplrZdeGOLVTUtAQh5/ORS9aqpNBxNFMXfTLQ+sqYO2RqXhH1ozDolBOYtpymKWTNU+6kErpTlM/AIJMHaTR5QqLRfjGYppDAwTZQI5mrF307Pzsb6gemoaxKpadKZJOJeIZmwpNBdhU8JcvnYIWgBsxthSOsvwVGM7woH8xAsRtCOHXHVQPMNS2spFCkXlkl+VQixUqsjeGcnxm4Hx85HPZiknkYFDTjhMT+IVLzy2WD/odt3YrLNWR8F0x7+1DfOtFYcfJgs6sTVBE8IwdEIYRgiH3F26k789w5dJQ1b07me6lNjndltt0acO6jj5oW6NDkBOs52uKVuupAG/81KaOUZx6doK/0jPuCNyxlTmqhoCuYpT3nX/DTOPfbKfv8V7dXLXkF+UAW2ie1B4KiMx5NL6VI7mu7xYw89uPFKOpYYaP4oyhzqwAEdjZfewGg0Q8qqu99kZMakICXhXAe8d2OZPm4f2ughAEawYC8ytjdKuHerez2g/DdD/urZU4adpvlPwf3D80DvkizvQWlvpdNK/SpuiBk/wk+4KIhlizojtBJlGvUa7DSpAtMUmqE633d5ejY7vdvAkLd/o4UWQ/zwHcsjcLkosVZMEvgQMNkIj6r7KqBoK//wdFrPvcX223qKeaMEHQfCUGwPNJRe1YD6rb72aCeBvnQwzJBcBsEgrhAye7UbYJHgNJnCkW2Fzxpkn2dvhOeHFqRnPYISf4Uk8U6K8FkaM73aKavr4Yda5godNC6RFuehXwhQGYn2O/NnNZkgzO1TuhLuCfWeiArW7jbLVlWJ1RkqIsEW9NS/FtYojLB/74qJCsHyJvIWRhYkfL536sgcpscfu8MA1bhZATSgaDIZYiRaTBvo9gOEMCQ6GE0gyQHAo7HL/xqx0NrfMjD5eIuWQ7OkFh8o8hpac0XAGDRjX5EnAhtg79HVpMRw4qq6OU6/A1aLZvuJjAxpl1yGG8O0CKBVTxRlmlhtkJ6HQDbstfeVX3Jw1gjCzLmnkC/vQ85qcMJc2JlKRm+VzVyv+UTx9UL5Wfb1LEMHJzUKd5qmft6btsNcBKwT1Y1bQL4LioicizRCzr1fh+q+d0XZwBnCyq+RC2SldQ/jYRPJWioHs0IYHf2owEV2QKryMINKKKXxfexf5sv8cenbTYY3UzdudsgPZvN2lG4Jkaf1crn4A9uTQpCsqqcixg+IqltiztEzeEu3fRujq1cL4moOeECbhKchFD08w95qkYBuLOVbE7lkAAFXCFBD3wuR+tpEHlx2/0Q0t29hw0f0qjlKRIl7C43ugqthMHixdYC3jSp+Ti+32wck1Y66Cxo4LMunK9MylXRq3iIylVv1di6tp21FtUZ6GPNtSeMgdp3CNZc2/W2MGQaCbXxEbw9vMXPpkT/XfCdyW1xsP5BmWuQOkRAn2wEBMcxpvffxlG5nkuFxlqF/DARlHaQT8/BAIEaxGjrMM3mdy6Djb4eRRjDifWU2QNJ+RvrEuKGu/ltf8cJVEZKm+vBULx9DygTR/o3+WMVdCPhh+buS5y015TsIlJCZBFqcDXJnSIiYT3SMj+6fCQwPsaoJBNWrMVIlHcLDHTbBlJ1EeA81EmJteMJhtK83S5y8e0lawkrsRMF4A+CBRBdQPNZSEl8++SWfqmMxjUdoSfZc+bgMc6hsiABdASxnAfJ3RaX7TX0SCNQoqLpao0t4GcBg/zH9QX3BezExy/HDIxHiZ3Ee90S5ymulmDVAHPx5fchgmA/XEk9EJzerd4O/8fRMdEgUy6QJTsYhUJbxTMRXvmsNwnmHQ1kjarfsR4zzRkW74D0AikNapNaMG9P12zATKCkBpWdklErgyM2Zbn3a0WNzQwW6575/oklAj46V5VRdZIp5QUGoyTuFA4pVROlQjMP2gyvEjC4UGSgzwTedIuPMJUSZgRxApyodazbYwKDW12ZYm4g4Kog9qqG6rC45bEUWD75rlS7BRNJKBbt8mqBs1V3VuVOuGyP8gCcbKxE+BJcks6I+5i/+k73c8vXaotmmyaffx/qeZpxGRwmG1YFI6PRUfM1DuJ7wBssu8AIzwX61MiG1xr4mtoG+fYvC3s760PHZ/lXnOecwk8XqRl/1dwYFHGVFqdj0dffMV7zRfkCaa95VCgmi41FmjQyU5qEC78R/mK5BJick8drRcTFu45Adsn6bsi1sFtXsZVqHOHe7q98T0gr3XArn4vbU7eetgQKw0um85oKw2qIiI83klgLQ+6kvMfH913T8av5g1wxFAhjkE8pKYDuQ29RIt1P/ffoQyui13oD9REkoDAvE9byfLkj4qG4IlNj1tq0Exf2jkyoPDyaSxVLt7BNg2Rc4B+dyqjw20XEno5PaKfso2PBabX2jE0DHTNVkBorxk+IauX6O4N1iHPRE9oUpJcUsHQ49zVxBz1n460pMGVg70u+vE/XmFEALHFjL0Tdzj2NtINHfKN0eriZlUURPfk+tmgBdgEKDN0ekjedab5R/a3550sy2BovK8nNqX7CsVQhJVH2eYXISu0PqX89knYz1fKS89FC0d8uFQhx8/enGSssJ5OIPyXLWdcPoVoWpqiaAH1ryFN1S7MvbTSO9nB4D6TLUGpgLJlTno0+/Z6X98uLr0VE2+2QYSIneAo/LL6AaAIPu5XGqT6pLt4qznSi8wqvgB2aKFiN5MYbZ9P1ZcI0U3UmIoxPxCnU+BR5EgIEb8qFvKl7Gi2EbjfpZ2wyOCAztDOTZ55DDyjeeC/qiTyZ4S+Qjhq3RLdILXMfsJcAqq9CuBblLneIR+LxgjDw7xtr3s/V/x2VKguSYYbLAfYn0zitXjyUarSiBhV8gYQYLxuVPouJT5IdDXMvjIXSd7nSAaPXzRBDUURkdc9LoBxHQGQT5tN0+RKCmwdAjWTZMs0gyq11s9Khdk0GS4SlIwQxsTzAp7qUxxu5zB6GISS0w6Y1V7zfpr/lIdby0FHzu8gN5JjHYDUTfi0F9f/GJRjKotxiFvAdOEC4llQo2xcY8klg7QSR4I7HUUF0ITRQzMrz9XY4lOelHo20FB4b7QStXyCqoE7SWTLIUZk4yUIJZCeAulFiO/9thOLsTMXhsIyn6m+cSJwsTz91dKH/R2W2u2MXr9bhVx5+zzIrVLHIWpZ0BatZno6qShyNUBgCu9ZY9ItWRjYUEWo98x5IFoBRQReSN36fxGwplJn53EdILBI+akLSoJS8w4Q5sokc+Nk+MOSksBfZk+xv6jzjP1L6m5L7OKam/KaImTPNsYVn6HfF52Rh3tbT+GgNqieMFUGVOhz9ssdd0VRV08xnwm6ubnOUXT0lbs8g6Flw6lAW348SxQlyAXmag4xFHUFmJ66ioOjLY7KVe8gZdxHreX2S3SkCSypQ56zd3PSLcApPVRJDAiJ7SaIel+/sX58/hE5IrO9q9FcfrxK79W7rntMag9htT6Dq5F9G6FRLJlQOPuMQ2Wt1Cs+N1UAoWbt3UYBtHmg9l2+3oN7awG1OLyFrTc0BYOa8LjPWURgiAEPn5tWd0Xjp+XEvQWblXVrIU6aDyk9H8ve9ZA0sP8e3SNpxM9/Es+AhutUppkCWaSV+dyuamS3ZbcHCHsPRTYy9lcETJ+87JT8bva57r1CS3xfvi3AsGoVJq8s81OxMrqwOQa6bGzUbaN+nUvQ22r74Du6txefBSId94shukPktkHDAV7YT4qLuZsqcaeWXgmkJX2thqAiQmIsBt0OmsCn3XJtZmEY/j18ZOETwdEdmH9u2xiHKAtdwhn0Xcy1fwEaosdmRnJVV/SmEHqzR0sY0zsSmJHryHwRmjTkJag0eSlUAqpO0OFEqV4hhgvKWn6GyOYRGXxzjqGWFzIsVg+GJbnZtX9q8vDSUm/lxFvXvetsZjiMVdXnd/r03GhLCyB1zN4KMq02R8zvwc9IrvkiTB6Yh4tBiDJRwc55z2zDLNQ9tpxBLqG6BMqOFOSGJmew+h9Smkm90oaE4wiGzNHrwXIMc/LMQ1BMAJdxnEOnK8nzwPp6lB3/yZBVVxZhqiPEGezAuXEb1yU6PRjZnp+mVdsJCVYASSn+/gTV4SD2bah9p9IsIb0TONZcckyN5zQroSLOTW5Is0AS+BnUPOutouQmiseuuga9ThJ0jGhvMlemOyaVtFiixiuOjm9OnH0jMj3Pj5gyhlB+z57n/sfD2n5/RWF6P7JYa86/JD4FP01obLv1E0QuUa7xxjcEim3Z1ED5DB6qzmazIy0EOOmQGft4WYjE5hI+eOytqLXVZaHSoRzAIiubLpNal04YL3dCrc9+h9/PDoSRRySPOiBuVBGxZZs6AUu7gjs7s2wqVERZGKvwcGCWD2sEsWBxiZ5CkzvXbgTXsattNJ1LMgQDSew3feY2jSY5sAkatZkONOX7voNedS2NdfDAylQ+WEkFQSaEoghJvLpHPGNUbVKmFd5VEsRwKyNSpzIEzQKBykGT9Y9cr26kXhcmUjCGx0khyXge+wPfr1+WG6jq+syuVD4ra9rV++7p8UhsxrMV6NUuXcTUp3tcAAUAqzjAhtzKPSzFMXAQRJ+aoYJrvGDgYdQ1hVYhrm2VjV/3g+hxdUhfWIrl0CtMUXRhhfp/+q64eXF+3fY9DPN8sxVdQSLAU/Yw9POdRGNVZ22v2lKOKBkS3CKsZzTQvEfONP6Z6/5JWu7CmUFeD2rhZGuDo8dCIKHBWjOQxTEd3YZYQcAW3qZy9TvDsbQ0kCZuKvkPkhaWaGTAJ8cKZ2zSaJkt3N5UEa5M2ovkvEr8UcNuoLFB30iWYe8qGvkD0FIvpLjUJK5SH72mVvy43tfwrsG4tRCeQr5t4qbP8Ls2pgzRlp7WizNmrvSUuxLIg7nan98WH0zBJsloZ5ipVgmD/43g1pAa1PqoPlCExxhAF170u+zhzZ2mrIdJPbRLWxPE9uk0cNs/slYNM/pbaj2jKomj/d1q11V3cIff1WMERmKFr97QxmXR6fhlYhNjfbX+Pkq1ASOEUeRbr6YMqzodAzbfyYwZ13RPBXg/Opdbg3GpBl6ad9L05zqqmE+FLn/rOvC1h3mQH2+ioVhY1Aw1/OiyWYIH8zA3eyRVZQGQada1wPScjOEp3dPetAFVLlvS29dn1UZ0EU8JpwmnI5XIhzYRYWPiTWSTvRHKXJy2TgrI4A1n+Q727PLz9SXMknZCDzUlQaOAwqQvolMpFrQEkI/YSuxoG81q0k6Q95v2YcEl2WO4PDvo/0RGC/mTwlBrhNePljgysLvkFo54j2nIq70VtGuMPfcGoErnFZbSnjAxh6DyfwRyd7PX+O+mb47nJ35lKtqr/hdMqq2NbwtJ6dd9o3UkZZFBDMTg/QaDrqj56NS3vZUnPKCGIqneHUZS+qofR/uCDmIrWbh7LWvhWISuJrf0fLlUtGsmePluCDkK8miQYyLM9muu0rGt4Qm7Nk6Cqs08U5YD0huodTbMtpT1UeJpIVJWUmQX1WjwSCfWcVVAmSZwKVLRLiy157O+6Lbp4rDhYQ3FOfWB6HrUHRshFqTk7DJkI/DKDZQ/tfTamBx5Jnt7ZByocrGBeAtRGl97bE/ysPvYIUr70zroIsYaxpiC4A3LG1HV8XQNMCrNvHLz9sNmo/KjnSA/onI5aonY/C/jMo+DE9RmGcAvSgmxldNHvepG6k+AIw0c96l4wQrwKmSmdp77lprZsiWof+a24Sk3szdzwTE0GqXf3cwI3JhYRK+FEeSUUoQqvqmieIau/fUOfkiOgHN7B4y61g5GWQ5f1g+gyDODNedeCh1SOXiavcKMuy8jnYzuCITCQ/iO+/GcZE7TU12+QVqXd/HucHyah79LCZYjeC5acZOwuB1TWO94x6VID5dw48x+EqhS5Y2yjnJvsyUoYLAya6IJg8yv7EVoASZvVv7TM1x3YaSV0Tn2GSemunP6xbQCaf50n++RJZmJxOSqB7u+3erLTki/6f77l5O+v0i4SQninllZFt4Wrda+SOihGKIMRklJVZwFDiMXAUvHzsx0YeGYtEEdOyYXLyCTkOliJBY8SfUXFFEFiB/0G6sBq1bodgE7ey4DoMxhLjXYEn6PDx4fDb/41Wt9WxQNgJ/1T3cNBacFWxTRYnOFmzl+kdbVJTzsw5hCRTt70rKbZ/Zs0J+kvfmPyvHWjML8aC1OBZ6DV7LjJ80SPLBQzLkJJ6N5szUyMQPIpBbj55cQq2h5nF4/pgj5g/2QYl/6p4E+WWeF9bmWh53OsBRu5gVmGKbIZXwd8yDcsfYXFcXN7u4eWkxAoOkxAsytRjjFWrlE6ss6Xr3uINZSQmwAmba35+OqEgz+tFXoCHtlySOdQzN+iX59xrwLA/67RrvdmqJFwaHrS1UirgrsS9DcUwJnLsVEFGaSYjJkqg0stf+UCW7yV2TPgf1Xvv+1mcEfbQqINT/5HTpV0jOSE8RX3LtFqb3HtXbt1EDsj5GjqDwDD/8YVvm+SnR0FNU8jil0Ubz1QrKKbh9jIIsLPHODPBofDcl1i3cCSy6kb/KTeoPw+9VlXA347gww0CRLfbXCWjB0KmyG8/iuxHR67bAN2r2+TXsbgaH8cOJ7wTHjIzKNJA0dsIsw+WBEB8qgtD/yynbbzKLPFBa8KnUq0/ORTpx5//syLq3U43D9KtFWY3r0J/zFR9a+z1Fwav/7UzQVhDlDe/sktg2/T4rnaK/FQ7mO+WBjUl5tQT3QHcANIoXSu1nWGVOgbcDRuveul4xl3wL3z/W3p+hEV/fQNbgPALvRQP+kXE+2mGB4m3uiGyXYJbypFRc5H5OuTTS5oBIknx3C/gBx4y2V++VD8UI7O//opvp76ZU23GVFhb6lReJfEnwudQD2pS9qWrEIfFs/kjg8XRUUd8sxFkI6001wh7dB1i5AqPs8OEiOPUzK7C8tuQfmkIJN6b4oMSSU4A5yxgQMqRiFDi1To6a8SMtWcGBs77MQX84xvL+EbDX99YsVf2vitUclF+w0Ca25hqdJA4RY4+tEvdnSB55U7vwDEWBz4j5Nfrkve7ZygyXiOY4YQS75RiHegnVszLfwE3zUb6bwReuJBoJgIkzoxGLB89MNRqnp+8X3bRcK19O2AnWFVz8EAZwCGq9ql8+eP6xTUUOyBBd9/aavQSeZkGuAa5CPRSD75XDpywHCc96t83W0s6bMwfAFhq/XbBkObJA94jnPXSCkIwSskpqoFz+gWECejO4S0yON6obVMKxQ3f83tsUCjF7zt7OOrX385IpWCnQG1EdtKwXbUdXbcmYYhx4I8tpul8owl+DJPSGQA/odoiQfJZDSmg3j2bZ+n8n3i0gmxlNlqZMK2VGUmsk6PnkbDoXE9U6J0qy7sx2/E3owCT6hVOeGCvA2hlMmFJkA31wXF2qo791eKfqJ0xmVeercJF5BbSLpGt63qvRQmXQN73/Ov0fhTIZ3eIxBR9GE8aW+3ncEHk4oebfRr3K4ZR75Sksv1QfIw7HTD88Zisn6EO9tDQejGvKeZEl1EsqrJLRG+fPcmg5yPmkShrcE1uYtMfakOmsEv+S5NU9DzJu6dBK69Nun90/4c5LCcfyLl5mz69/Q9kfpIR7pVG+6D2aRENSMS+1ox3AM3BCWoOyPMebqVeGBfMcLHfFkTZKwvsE85C00gi0pycehFX9bsyT9urwRVZy6DfYxhnoXTYznIn0UWhzBo3U3iz3MUY9fhVh0hG4xNk3Zo6XydNWWQ7Jn5bI4/Y0Thjz4iYch0e7AvB15dleVefOUdkyyY9f/3WUgUY4sNgRUNC9G8T+/swrZytbQHoGR69XxMsE06at4/SNA7svDp9XYuerjzLEYDxvNYwBIHngmV8UTQIubC+YB+L3ji3/HFu6nROOML4PWNTNJNzqVxOYvqy+3p4S/uRk2AzVS4O8W20mJ8g2tZVMcy0f+/+K2DI/uImjdnF/pK72rcARrSN1ZL4AQ0nHrlpa/3yDZEAbav3x1U8a9k+UkOPXxixJGYCdJquPlhpsPLDG2Er6H9dsD82hStRs+uA/Lq17lK8+zkEQpZhtPpBN9wL7OzydV0ho8LFIJwECg44ZWdPJkwXOGLpTtsWBlH6bv+/4s2VPhI0RHbsdwebBKD1qaooXMHPcn/47Lu+4g2exGZnuNhENKokzCsSE4C3t7G7N7NisV1JmEdUTMGAzTnUBwBosJQzXGsa0Ecb19+3wx/ldqQkTcn6dNFhLqdwOQHv3gYVO+XX6bWtJSnwBluPLDYiIleOsuFU09YCp4NrRFFuFqxV9+j76CAgmPDDIqmgI6K6Gnb+d8Ym0XHFaesVP28phXpnX0D27mSlXu+YPAHe1XpAwu1YNiukNG9tI8g8b8iii48fTihnb16vQ4uZajM4VYsY1JUHfcfJozu2kIW+N7/20cQZt/Z7EajcHYeDaWqSqepFftFXd5NU92OYFCXNB5wTbjT0dIyv7urt6nI8EqgpNR3kOvi4YuFaO1iyo0c0G4MDrakL8ODYaM64TESFIXCacooakg+vb/9TD2iZed/Mp0MrXb9cF4TvuPm1oObDTe/zLDOQoqZFxzwskfFhtlYNM0qpx4hTaEMVVTaExN4mvM5QrcO8VGyM0O2DayA+51MtrWe8Zy6Z6laMf7AOdyQXXybeXtc59FRRqsHIjBJTsoe1jK/HSFlQMVPv33EU4YeQpXaqXOEFoZDd6+m4n52wUjhn722l5qwSloqa04xXIltuQ6o//Bx9iaihfUQ49dZwijLG/fxn1GqgVSIkcBs95JhQf+yQWbc4BXA7DFsqW+cikR2OxLsKDjKzQfINMzFf43NDV/AuzPBlmsP1qT94SdbCk5MsUAfYPTuB3fwi2ZlsKc+cpFITO1jUdRayhK4IsfrR98T5ct21l4KHy1wB5PFIJNTXmJ7yJAl9vq/OWEKYOyB3GBFu4m7VD6v2DKb8AAjDiZTYdcTcvT8sZA1MnC6OcShjnMIKDyP7ZdGQcxxoDzf+leoRMIROwIQw+qZtK5mofnY/IT6lXXrR4xme7XzbJm3ubsh93WAkB5Tqmn4ApGrfatltOSunXHclB9u2UJka86gLqKsWA1+zHMVau4XqZC1zdJlA0R1wyr2Ga9suZ9KmrzwHgWMJAunAwzRe25hIeqPjfmGsYfIhYjz7EJO2Z+SgUnUG8jKwrFOmMxe/65H55VClyoaCv+Mdm3J6SuiHP5frVGaAVWIg9TA7Fwq4J0Lu0OgqyvzzYpxy2UR62T2NujZ0r6jVbYF6EXfcKbac3QTlTkf1YEPT04DEyjIqPToKXotnv8xznd1OtxnljFdTdatmTchK63j9iK3yBoi1ibptT0iRh1SLaY8hka8q85ACoz6UzPpjtJb5PFjO76gC2KodeGk4cOAkciJ1xCRFVG/oeMPCcqBQk3Al65NFo5KKVg+IUWFZNUcntMbCk1SZayoyi4/3aSFH+R7NfSN6ZFFskz0P+FbeeNmOggPCeGHHDmcWsQr+yguESxM5WirtSHEW8fh0Yk7Ki67YxpK0xYv5PHs8+ruvHspaIBNMSLvISOCDhSafs76g44OYzKYX+sNMji8s9mqsPB94e+SGjeP8v6s4nnuGxSaYRKhv+iAQI3IlTlGRoTCgiqnrGPWFjVLkTz+p3Zipsn+TSrYvL0EMTS+8qTsipx2QAsaGRksBei0knHPMbYoxJ86FFOuzDiNn/99rH39c/1xwnBpYu3gexOJUcbWUgrNXliQN096RES/2yVC5JuAFqWw8AWEkpGwrkgrBJwEUBMfsE8eyn7trUY3OPvtL2OEasWfEF0Brm3dqgpo8A5HnYA5Lo7tQ9QefxWfJUwEfCqMHz3gALyw0GmGDQBsRWJrOvzHZcSSAyXZ/p+fVI9uIMLWwbB+Vrk85hreBKRoFl/gjMUF1gJMRoNL5pVfbnDa6BfuBXICxiYpxS+G6mWv9BHHCq94p2iw9jQqyGlvgbBfu9SrHiRL7RTN1okHvgKDThLtKn3S1oSDjYoKU31+a4YSDHGlKcT6C8sFgeEtW9dhWi9HYE7s3KnTkIE5pygwAmSAx6c9WkZrX+vj420BSZtda0AmSy3o6jXMKhwj79WqxLt8MYUcwQG5p1NxqgJ0aj8Rf3E1xj3UNazm48Ue1ABVPAR3kUcRSmaL3hpQdlkF56kfxlsrJALi/xXIGvXJ2wYagOGMm5B9Pd4A/tv87HLIF8FcMNfaUA0u3aeoDIxbS6vWLHx4DaDU13s2yzQsGckG6mCLMLdpf8Xmtxw0CmaoErqdor04P4juFnHOLgl8hVUndKYD34h37Imwp8p4MvcjDQz+9e/RObM57NOC10w8l1A+YS6HYQqlR0BicnjWEG2I/X8ZocjB6q+3YKxg9m83OFGPkhmjhOHV0EinBSOIIFRTskTyLDmBJYus9IvlHxmAaGSELobieXzDMjK6BkAzLU1Xr7NT0I8Qhhmwru0yRo2zkc/v0i7QEp7HIamLsJ2HF16knW28FQIvKOpzVtLBYXHfRLrZgHXctyWKwdIHmnC0mpzxCIgjE5+mHluRbjB7dGQqbZ0/QtGwlKZAXu/n54Xdq5zcaxrbmP0VVcjifvLnJ2mmuTxqe50gZZO2+hHylUuks1k4TKNI7JSQtJs5KB94YShA+ip07dAyVerlRbTMX4LSBhURFXM2a6zv0AaWbMGISN//1FXAP9/tRjiQqXWDKceS+HNmTyyEdmYlozAb1B4ejeQ5k5GhYPJxsiiLT7auBe0OH9ApBQulkBB7HUVMbtkwTs9tyI8c7PPAKdZUjUzgKZkoiePjMIlGkgxiSgw08sYERmM51SIOR1c+d1d8KgyZq3JnUny8qLLTCSkzFptFxDW2nkQyh+fZHVv4ksAbh2zbXdpL8D15ZOeL7a3GD16HOa+n9AJpWic/OxMOLGcaTLnVnlWHqUY2El3SzgQCwkfyI5A1i35l8nAdIKEW1DwWFNZH3tKkoyPKGwqxdDYGOeEcLuoiYoBX0ewrqJHxGMBSCzZKzmzCU+I73S3K9p9CrH3R5a5NwwskKdMAUmhRKdaPaDEvxDnpyUR2ZSlpIbttLPn22qNo5lzsz1MZvDKUtni9dBWlmb+2EF3vDdQ3BYipOM/wt6JAVJilOzOK6eyj5+4jLwSMgkpnFIyjuznk5nickzroCSyOPq3H81u7BbODylyqvJv0yf/fOmxSPeVVDPhBhchPvshFeaHnsuR9zVsKJuyLEz8mfFRx59idXNZGTvOdRC7r93ECrZgcspPEewkUUV1nDR8q2ygDoedDkgboZQC3Yo5pYn331oZkdC0qkfIzLlD5HYGXQ8Z/46EasxiQuupl9AnvxXCZcd4vRyl2Cu1DN5mPpk17yb+o0BMPG+wNv4PkFgc9pXCEc+dbMMpGqL/HS8GDptwd7JHzOGl42nVwObMqR++bD+uHH0yLy1kHGH3bJ1IeQlsq375YfVfD0gLcObokghYzUAPj9kG7L2UbGULb+DMZyY7Mu928qhOOuhbsyPHhvWOHzSFV9NAjpHJhxC57Xmg54f5G3Hzhtxcmg/wOfngppywh3c3A6UnW0dwGO8NX2RepPYBmGOGybEhfW/HHnlZ/XoNRW686aWckG6CrQHO/XJPqroQa143U9UBQs+mRBZzpVmmeEo8WGkK4WDh4AIW4WVmh+b2nsAss1fW/bV+o7saWfj6elnEE1O2rBiwFUcWiLEmTEGxbnCmXgVBUMeEipPdDlgaMJMyr+Pr/zjbILL3YiEAYUEfFwqsX2xh6Ly6jY2TYDtu55r24EZsg+WEbQ0xVuTow2mXpu/xbDOcZEIVjWxOMDsF26rv/yaITIK28XY/wj+3w8lNpUZn4RADxcxOjXamFPuf65E7QyYNTO/f5gSHPravYaV3W+C+5yhCSTYJY4D8lt4ZBM4il75N+PAb6IeRKGjD1x6lb+YSnRtpYvn4gzV+u4TsoRwQncMkm/E6vfRQWvgLIYIBsM4+Uov7nrw3y8ErLo1HsNq/20w0xtGC0mySymG7k4TrfoZMq3cDLsB4yG89tmvXiA4B9dn8gI4EekhzV/vGlJzRtiO7dp3kSun/gcFPC25DV67UKAfUy43K+qL0nfBXrLuoq4kVNYqK4xIhidzdTvdmtc7ehrT40KkRJvloyPvJCmPRYflL4YvwacUtIAfy8CQoFRMK7vqtH/ski5TBxHyAoaCvKEtKBhGZ+6wgW8SeXY4fGbFWvB9aiHowThs5KLVP9eBoMKUmaD1vr/WnqSk+PqaXKzkyxTHTjQJYT1ioncY8oWOYvoDQreflQRMlLlNpQphTXe274iz5Wza0IlvulbJidRZucZTj4TMTyd3yzbRjjx2eURwvtcurFcaX9eu11WaP56i39NJxD+1NaCGMv+3Zus4AblmBJKMkPksxsyHHdnhdeUY0grK5GBahzWs4+Ety2c91nYmA2bQf4xmVIdAjpe5ETNAt7vJZLJIcgOkbx8AdCl4xNzStazgD+TQK9tAhYnbUY7s8Eo7hAXAOcOBhxA/NVLLnQB92x7dqbkHaI/aaIVibkmPVOlJHEAu9bGwOc/5lKn6MlDNOtdHtJXe9j/ssO+PkmbI+p3Zqcy9lDEF7irFDRZD4f6Npoe1O0juvzXGFEgbGng2mobMyBPB9T7sxnL+GKcyIiwMrnlP3KTOhf/9GpG14C1QWqiW06rDt67EE6POPlE5C8jrcj0N2x47mJlQc9dvFBxh8QdDx2P4P7B4nYpNGDQIMzlLvAt+ytd1VlUi9WI6QRdCl5KK7ntjelhljm9TY7tyjYqlzr0+rkSyY/hPAd7Ha86ddruGzX2A5D8TOsm8EAt0sqa1pFVFkXKGRh4PlOmIkZVSpoBQbgheX3yKSVI5jhC6C5nKK6lCAWZXztOskuBMuroukWhFfvmLA2Lfv1DGFpaBGYmv0KK/6qlMudTsLO/tWrkHePgILq/qYyxvaIR7Kcz666utACjhKHgrE+t0ZK4Agg4we4NtzqX6MZZUU3XfkEkI8Y7FIrL/V9v6sHfH0KBL4txq37Use82R/OL5cBlftNyiL2AaizogUx8roKCFcJ1PvT/n0ccgJ7q6O/apTyrvHpZyl7IRbvTdQBhoxItqVhH3HZN5rDtXcL/rNcJGekSXnLz0UHf3L0s0KGScwqAmCROGnLUFJ/kcOiJOp2xjwrpdoQKyBS4uidjOKOudUlypfsaE6sNTOLPDLRtRPnewS0MQ2DQc94zvgfceXTzw+UHxRKP4noxCkNCzZFsyTkaBlu4dYu1mWVPS4zpo9wt7nDM8/gKgVVFAnUfEVyb94kFq2yMer0cAabEIgmS+eKKO87Amq64s7U4h4BBoVS5npGcV+uyfWcAu1zO4kdUYpJdBq1d+ScPl1u7UmWtMy1sCR5wNizHZXqFEmcaqlteMimd7njwLsdueY1M8GJd4X9bMW1RY7Bh/nODmqN3Xx0/fYRNbUZEFsvmOPIo0k3zixQLV4gNPBcuO78+qIIG0djzLX2OaHEl6XFYUWx+xFx6goP7u7jwGA5HY/8Jyk3EU1xUvsJNskyc53gJfwMnK+jANW5DrLNSw+G15VNippguOLOfKcNdfHWq1CbD8ezUWwhdVUmUeQIaYPZFrtm5VdFNXM/og9o5MN7/M7yPd85r1AqoFoo3Aj4YP3VflpmEj0UuJ6SraaHNbDBAr3gGMmMZtQUO7wBe4hppcy+kcnVgFqEoVhxZWABUTOXR+eR95m78NYr+Yoso2RogR0kf2vaQgS7FfDKFcl6RXlq4yYrTurHZ/b+w24CYcKNWzsjlZebD5X4DRJTlOZ/G7ieuyaJzLCEAJ7JNrDBFt/+bsH3BJ07KnnV7LKJIt8jslDUAsmtgVNdLayqyCyvfr40gHM2R1GmK53o2RL9CfUyMR7XKfhbFnYZ/E/xxhnYD5LVTpADq1K+iXfEL1cWcVS1L9ZsGavBuvI+tZLPKSd4xDUf2AHtGMsoABIgz9Z1sFR1ba5QRXy8ZrQBEVa4HFlb67EGCg2xvBBeNvwIe+lkMlLmGyxz+VcjeS+b3/+mnmSnyzvtvQMr+7wkd1GmWvnEtxUifuXMOWZkNtjZhQdQD1tegDX2AOE1eYGa7ivbpoXgqhD/vwwkibKlFt8fx9ihauVRhhMRIMZWKLU40HjrfYV300wzIAo+MBQIn7Z9DUL0AAozbWTcOBUxUIRCMDuqo5wo6eh9drb3PzKNS+Q3kZs0bO3aUVyYY+L9JkWHXJ2/5gUXD0jBC80v83zrMtHKeiZtDoKArp/jp34mAMsVzxBPcvpYD+Q6p8HNY1zb1FwUkAh4hz3GjZimFo7fUMHBFxa3DaL6YHbXmT2JwQ3R8AeaFMcNXrOMF3yBDGeKS3AQ50GpMl8pb7WxXi2v5YEon2p2LEnj4dePesfJjKCwH3uHgk+39MzbATXsijAjcBEr1pbmty0GSO3JihmJVPP5NY8l6YcbrxDmKVkH+5YgZXN8odveCe8vpJp0xi7Q1MIylE9s7YsnhydE8LpmpuLtW1dxq0tLWykZQgDmwQQRwzAsbV5gyZzY9daE6N4B+wTcnaXkktI/j7d6nrW/iLtSyL7iydGyHYZWTSLhZfG2Xf07+p6zgnQ5phffu9S9mC3gWhST44/OOK07CWGqWRwRus1bSRS2AmpP17SnOxhZqHXEG8MVipebTzQVwkvAejt5cXv1yvNRERywV3jYqKDRzB4Snog5S7yCSYufpZxcm/ym6nKrmd5jPztwWDwwMLDWN9VCEZSVx9X8GA6o/341KSn3ofhrKat8kyv8XFPaLbA2oo4cXhesJxTi19jL47q7V6D1JuzyujWOOGrPzGQfN6pTJ0zE1V9QGuHT6U7KULiLOpJbB99OW72NsS5zlSjP+GHAlWZGied0ohuPlEaemRejJnRJ19EzPzzhX5WoTaguPynq4JsN77MfE8ttfHECZ6yEhEoku8d2MhX9m3PUO5z3hyE11UQ7UaHejbxhfcJKYhM4dYAG9b1OquQcx1G35+6WqprEBmsZgtHR0DJo+yaEbG2FegU66APkx9Ug3qLepXBhOC5kXS6ZIuIw2Ao9lY6KuC4vraqkOE8TSc0iXocm4b15edJPe42mYiSrVbxlNSXyvs4Z/S38IljK+pNhQ7kO5/wCUpQvAGTOR+DGrhQTRudrykFNuTff7XrKunqyVhT1spdjeHFnpaWacG67oNZegWh2OO7EODGBsK7tjT3mNfgnbzIlc0A71acW3xTpuU89R9t8kQKXOthCOVawIPuul7COV+0FuV8cDjKCmsSZEYnPtUg9WKjTqzeNfQoU5djSVWS67ZG3jx2QvL6qRg6Z+xRFbwl7HUP2plu1UsRri/NE1wA8/zVVJAiKDu5i9een1VrcchMTUnAav/J3EqmOOdjcfiVZMYzU4ZPN3oAv0uSkvbYPnDEWzT7f/Gf9UWIStZ0l+aEzKNqdFCz6sBYaFnk+3dm7O/bJQZZ+axhKBOKF/aPfDkgL1lRzxvI+cmGjUTBO30n3COpg9D3VQqkybqsGEs3K/1eo9y7jjE+7yJcnZNIBhniq+Jt+22LuMj0qx+2wXlHNtbWkkQ0PtUGcpNQ0Ykkxok9tMJjdwP6oNkosHjQKo40rwRsHIPaNkZP/LORC9YKNqnuKCN0omWgAMZP9XXVeH2xH0sxBXoaOfuCisAeXGR1aphRm/z6as3aRj9X0gJQNGom5EOI5+6Fko71lOGyLKD/aZ2pV3RvWvqx4leLv62VNXk8vr+2mLKYxH9Gyx8X5rbkZAfUytGvV2pq3wAaMedU6KyiJQGFkJmpD2dnVnTsNsiHc5GA1r5hQnKwJkTAPp8mA1RbGj0eKnpwpjuyG8AU6CB5bhwOCwsPivMKUBBA/aoCHQ7qz5mIHKLQAbPsSvmhghFVPjbE5R8qbi8bqrDLaP33dpskweLjnjd1NvsZpvhGkB8Ih6JS5cm8hei2RTVzZiYJF7kdni9o+7MUOM7Vpxd4BlRxrusk5y5LFNGJUTDEaRWpd6yjTcjCM1E/mmgeUqd3YfN4XL4L+70U5AQOs98g7RSDbbEzdCU/8dwgIrwsYWy+abOtGpqfMRKZb2eXAu/7kaNGfyWHHn8ArJzfGUrAQjEcjLGifKHaCahNztks62GtQaej9tWpeBIZXdTKgsd79NNDS+ONNJVpkQTT+3vN2O4bmLLsAWizwpPLJYUqGFLdq6T0bos8ReE9Azhnq9PUi6phOHqZerKJqzlfN9ktamSyVw+QmsjQ+FR8oNnVxqjhq78XfZLst2eYEFvOaLPh2C4QF3UWVASdWUmDTLNdlwy0otUHNtKiBQENmV9NIyza81dmY/Gr6YTRdy8wg15vct96DXF10sLVv0Rykq3XMBHnVkeLvC5IPOPzWkFUrSHDovhNHIowJShsNT7KzB6Suwxg6mb8EfCNhn9ndptkOTDna7Ar/gvIRx39CvU1rNbWmip4/AoVIbJ0pkY/ZVnY+YYFTJuvUXVfbDCYxLpE9zTOFx06J8uyvecBpBQU9PmaCs2UDgOxjo/fdSyGlxlO1C+VqcosTiBK1N3tJ7gl2QL1MuYFxsAE6Wkai0rQI2+clWKKy2sy3aHO9LC7K/6mTF/Vg+lVV5tWGmc1gtrCUfPZ99dlXrX6pGvuKfb8lXKlBGXlQDM4CRFRmYox5P2XOzpt6ofYSWS2okfjCmMq1sHM+RUBLEDLtDNqSB3GH4gDHuUk3J8PWFbrflikOZl2txn2PcTlrmhM5YdQvfXJ95ROTyEFiC+w2hmcLsvKf7OqH4dlvGompQoLRm95BzDBwXR3ZA4IsFX6W73VBGcTPfiDI4w
+-- Fly V6 | Rainbow Neon + "by D_Thuan" Circular Menu + Toggleable Fly Button
+-- Updated by D_Thuan (Fixed post-skill fly loss)
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local UserInputService = game:GetService("UserInputService")
+local StarterGui = game:GetService("StarterGui")
+
+local player = Players.LocalPlayer
+
+-- ================== CẤU HÌNH TỐC ĐỘ & PHÍM TẮT ==================
+local speedLevel = 1
+local BASE_SPEED = 36
+local SPEED_STEP = 16
+local MAX_SAFE_SPEED = 220
+local ACCEL_SMOOTH = 0.24
+local toggleKey = Enum.KeyCode.F
+
+-- Trạng thái
+local flying = false
+local menuOpen = true
+local showFlyBtn = true
+local aimPlayer = false
+local aimNpc = false
+local aimRange = 450
+local waitingForKey = false
+local currentVelocity = Vector3.zero
+local lockedPos = nil
+
+local flyConn, aimConn, charConn, inputConn, dragChangeConn, rainbowConn
+local bg, bv
+
+local function notify(title, text, duration)
+	pcall(function()
+		StarterGui:SetCore("SendNotification", {
+			Title = title,
+			Text = text,
+			Duration = duration or 4
+		})
+	end)
+end
+
+-- Lấy GUI Parent an toàn
+local guiParent = player:WaitForChild("PlayerGui")
+pcall(function()
+	if gethui then
+		guiParent = gethui()
+	elseif game:GetService("CoreGui"):FindFirstChild("RobloxGui") then
+		guiParent = game:GetService("CoreGui")
+	end
+end)
+
+for _, name in ipairs({"FlyV5_Neon", "FlyV6_Neon"}) do
+	local old = guiParent:FindFirstChild(name)
+	if old then old:Destroy() end
+end
+
+-- ================== TẠO UI RAINBOW NEON ==================
+local screenGui = Instance.new("ScreenGui")
+screenGui.Name = "FlyV6_Neon"
+screenGui.ResetOnSpawn = false
+screenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+screenGui.Parent = guiParent
+
+local NEON_GREEN = Color3.fromRGB(0, 255, 140)
+local NEON_YELLOW = Color3.fromRGB(255, 215, 0)
+local DARK_BG = Color3.fromRGB(12, 14, 22)
+local BTN_BG = Color3.fromRGB(22, 26, 40)
+local TEXT_WHITE = Color3.fromRGB(245, 248, 255)
+
+local function addTextFit(guiObj, maxSize, minSize, pad)
+	guiObj.TextScaled = true
+	local constraint = Instance.new("UITextSizeConstraint")
+	constraint.MaxTextSize = maxSize or 12
+	constraint.MinTextSize = minSize or 8
+	constraint.Parent = guiObj
+	if pad and pad > 0 then
+		local p = Instance.new("UIPadding")
+		p.PaddingLeft = UDim.new(0, pad)
+		p.PaddingRight = UDim.new(0, pad)
+		p.PaddingTop = UDim.new(0, pad)
+		p.PaddingBottom = UDim.new(0, pad)
+		p.Parent = guiObj
+	end
+end
+
+-- 1. ICON TRÒN CỦA MENU (Chữ "by D_Thuan" bảy màu)
+local menuIconBtn = Instance.new("TextButton")
+menuIconBtn.Name = "MenuIconButton"
+menuIconBtn.Size = UDim2.new(0, 58, 0, 58)
+menuIconBtn.Position = UDim2.new(0.04, 0, 0.35, 0)
+menuIconBtn.BackgroundColor3 = DARK_BG
+menuIconBtn.BackgroundTransparency = 0.06
+menuIconBtn.Font = Enum.Font.GothamBold
+menuIconBtn.Text = "by\nD_Thuan"
+menuIconBtn.TextWrapped = true
+menuIconBtn.TextColor3 = TEXT_WHITE
+menuIconBtn.AutoButtonColor = true
+menuIconBtn.Parent = screenGui
+addTextFit(menuIconBtn, 12, 9, 5)
+
+local menuIconCorner = Instance.new("UICorner")
+menuIconCorner.CornerRadius = UDim.new(1, 0)
+menuIconCorner.Parent = menuIconBtn
+
+local menuIconStroke = Instance.new("UIStroke")
+menuIconStroke.Color = Color3.fromRGB(255, 0, 128)
+menuIconStroke.Thickness = 2.2
+menuIconStroke.Parent = menuIconBtn
+
+-- 2. NÚT FLY NỔI RIÊNG BIỆT
+local flyFloatBtn = Instance.new("TextButton")
+flyFloatBtn.Name = "SeparateFlyButton"
+flyFloatBtn.Size = UDim2.new(0, 54, 0, 54)
+flyFloatBtn.Position = UDim2.new(0.04, 66, 0.35, 2)
+flyFloatBtn.BackgroundColor3 = DARK_BG
+flyFloatBtn.BackgroundTransparency = 0.06
+flyFloatBtn.Font = Enum.Font.GothamBold
+flyFloatBtn.Text = "FLY"
+flyFloatBtn.TextColor3 = TEXT_WHITE
+flyFloatBtn.AutoButtonColor = true
+flyFloatBtn.Visible = showFlyBtn
+flyFloatBtn.Parent = screenGui
+addTextFit(flyFloatBtn, 14, 10, 4)
+
+local flyFloatCorner = Instance.new("UICorner")
+flyFloatCorner.CornerRadius = UDim.new(1, 0)
+flyFloatCorner.Parent = flyFloatBtn
+
+local flyFloatStroke = Instance.new("UIStroke")
+flyFloatStroke.Color = Color3.fromRGB(0, 245, 255)
+flyFloatStroke.Thickness = 2.2
+flyFloatStroke.Parent = flyFloatBtn
+
+-- 3. KHUNG MENU CÀI ĐẶT TO RÕ (225 x 220)
+local mainFrame = Instance.new("Frame")
+mainFrame.Name = "MainFrame"
+mainFrame.Size = UDim2.new(0, 225, 0, 220)
+mainFrame.Position = UDim2.new(0.04, 0, 0.35, 66)
+mainFrame.BackgroundColor3 = DARK_BG
+mainFrame.BackgroundTransparency = 0.1
+mainFrame.BorderSizePixel = 0
+mainFrame.Visible = menuOpen
+mainFrame.Parent = screenGui
+
+local mainCorner = Instance.new("UICorner")
+mainCorner.CornerRadius = UDim.new(0, 12)
+mainCorner.Parent = mainFrame
+
+local mainStroke = Instance.new("UIStroke")
+mainStroke.Color = Color3.fromRGB(0, 245, 255)
+mainStroke.Thickness = 2
+mainStroke.Parent = mainFrame
+
+local header = Instance.new("Frame")
+header.Size = UDim2.new(1, 0, 0, 28)
+header.BackgroundTransparency = 1
+header.Parent = mainFrame
+
+local titleLabel = Instance.new("TextLabel")
+titleLabel.Size = UDim2.new(1, -36, 1, 0)
+titleLabel.Position = UDim2.new(0, 10, 0, 0)
+titleLabel.BackgroundTransparency = 1
+titleLabel.Font = Enum.Font.GothamBold
+titleLabel.Text = "FLY V6"
+titleLabel.TextColor3 = TEXT_WHITE
+titleLabel.TextXAlignment = Enum.TextXAlignment.Left
+titleLabel.Parent = header
+addTextFit(titleLabel, 14, 10, 0)
+
+local miniBtn = Instance.new("TextButton")
+miniBtn.Size = UDim2.new(0, 24, 0, 20)
+miniBtn.Position = UDim2.new(1, -30, 0.5, -10)
+miniBtn.BackgroundColor3 = BTN_BG
+miniBtn.Font = Enum.Font.GothamBold
+miniBtn.Text = "-"
+miniBtn.TextColor3 = TEXT_WHITE
+miniBtn.Parent = header
+addTextFit(miniBtn, 14, 10, 0)
+local miniCorner = Instance.new("UICorner")
+miniCorner.CornerRadius = UDim.new(0, 6)
+miniCorner.Parent = miniBtn
+
+local body = Instance.new("Frame")
+body.Size = UDim2.new(1, -16, 1, -34)
+body.Position = UDim2.new(0, 8, 0, 30)
+body.BackgroundTransparency = 1
+body.Parent = mainFrame
+
+local rainbowStrokes = {menuIconStroke, flyFloatStroke, mainStroke}
+
+local function styleButton(btn, maxTextSize)
+	btn.BackgroundColor3 = BTN_BG
+	btn.Font = Enum.Font.GothamBold
+	btn.TextColor3 = TEXT_WHITE
+	btn.AutoButtonColor = true
+	addTextFit(btn, maxTextSize or 13, 9, 2)
+
+	local c = Instance.new("UICorner")
+	c.CornerRadius = UDim.new(0, 7)
+	c.Parent = btn
+
+	local s = Instance.new("UIStroke")
+	s.Color = Color3.fromRGB(0, 245, 255)
+	s.Thickness = 1
+	s.Transparency = 0.35
+	s.Parent = btn
+	table.insert(rainbowStrokes, s)
+	return s
+end
+
+-- Hàng 1: Chỉnh tốc độ [-] [SPD: 1] [+]
+local minusBtn = Instance.new("TextButton")
+minusBtn.Size = UDim2.new(0, 36, 0, 27)
+minusBtn.Position = UDim2.new(0, 0, 0, 0)
+minusBtn.Text = "-"
+minusBtn.Parent = body
+styleButton(minusBtn, 15)
+
+local speedLabel = Instance.new("TextLabel")
+speedLabel.Size = UDim2.new(1, -78, 0, 27)
+speedLabel.Position = UDim2.new(0, 39, 0, 0)
+speedLabel.BackgroundColor3 = Color3.fromRGB(16, 20, 32)
+speedLabel.Font = Enum.Font.GothamBold
+speedLabel.Text = "SPD: 1"
+speedLabel.TextColor3 = TEXT_WHITE
+speedLabel.Parent = body
+addTextFit(speedLabel, 13, 9, 2)
+local spdCorner = Instance.new("UICorner")
+spdCorner.CornerRadius = UDim.new(0, 7)
+spdCorner.Parent = speedLabel
+
+local plusBtn = Instance.new("TextButton")
+plusBtn.Size = UDim2.new(0, 36, 0, 27)
+plusBtn.Position = UDim2.new(1, -36, 0, 0)
+plusBtn.Text = "+"
+plusBtn.Parent = body
+styleButton(plusBtn, 15)
+
+-- Hàng 2: Đổi phím tắt PC
+local keybindBtn = Instance.new("TextButton")
+keybindBtn.Size = UDim2.new(1, 0, 0, 27)
+keybindBtn.Position = UDim2.new(0, 0, 0, 31)
+keybindBtn.Text = "KEY (PC): " .. toggleKey.Name
+keybindBtn.Parent = body
+styleButton(keybindBtn, 13)
+
+-- Hàng 3: Bật/tắt nút Fly tròn nổi
+local toggleFlyBtnVis = Instance.new("TextButton")
+toggleFlyBtnVis.Size = UDim2.new(1, 0, 0, 27)
+toggleFlyBtnVis.Position = UDim2.new(0, 0, 0, 62)
+toggleFlyBtnVis.Text = "NÚT FLY: HIỆN"
+toggleFlyBtnVis.Parent = body
+styleButton(toggleFlyBtnVis, 13)
+toggleFlyBtnVis.TextColor3 = NEON_GREEN
+
+-- Hàng 4: Silent Aim chỉ Player
+local aimPlayerBtn = Instance.new("TextButton")
+aimPlayerBtn.Size = UDim2.new(1, 0, 0, 27)
+aimPlayerBtn.Position = UDim2.new(0, 0, 0, 93)
+aimPlayerBtn.Text = "AIM PLAYER: TẮT"
+aimPlayerBtn.Parent = body
+styleButton(aimPlayerBtn, 13)
+aimPlayerBtn.TextColor3 = TEXT_WHITE
+
+-- Hàng 5: Silent Aim chỉ Quái / Boss
+local aimNpcBtn = Instance.new("TextButton")
+aimNpcBtn.Size = UDim2.new(1, 0, 0, 27)
+aimNpcBtn.Position = UDim2.new(0, 0, 0, 124)
+aimNpcBtn.Text = "AIM QUÁI: TẮT"
+aimNpcBtn.Parent = body
+styleButton(aimNpcBtn, 13)
+aimNpcBtn.TextColor3 = TEXT_WHITE
+
+-- Hàng 6: Chỉnh tầm Silent Aim (studs) [-] [TẦM: 450] [+]
+local rangeMinusBtn = Instance.new("TextButton")
+rangeMinusBtn.Size = UDim2.new(0, 36, 0, 27)
+rangeMinusBtn.Position = UDim2.new(0, 0, 0, 155)
+rangeMinusBtn.Text = "-"
+rangeMinusBtn.Parent = body
+styleButton(rangeMinusBtn, 15)
+
+local rangeLabel = Instance.new("TextLabel")
+rangeLabel.Size = UDim2.new(1, -78, 0, 27)
+rangeLabel.Position = UDim2.new(0, 39, 0, 155)
+rangeLabel.BackgroundColor3 = Color3.fromRGB(16, 20, 32)
+rangeLabel.Font = Enum.Font.GothamBold
+rangeLabel.Text = "TẦM: " .. tostring(aimRange)
+rangeLabel.TextColor3 = TEXT_WHITE
+rangeLabel.Parent = body
+addTextFit(rangeLabel, 13, 9, 2)
+local rangeCorner = Instance.new("UICorner")
+rangeCorner.CornerRadius = UDim.new(0, 7)
+rangeCorner.Parent = rangeLabel
+
+local rangePlusBtn = Instance.new("TextButton")
+rangePlusBtn.Size = UDim2.new(0, 36, 0, 27)
+rangePlusBtn.Position = UDim2.new(1, -36, 0, 155)
+rangePlusBtn.Text = "+"
+rangePlusBtn.Parent = body
+styleButton(rangePlusBtn, 15)
+
+-- ================== HIỆU ỨNG BẢY MÀU RAINBOW ==================
+do
+	local hue = 0
+	rainbowConn = RunService.RenderStepped:Connect(function(dt)
+		hue = (hue + dt * 0.35) % 1
+		local vivid = Color3.fromHSV(hue, 0.85, 1)
+		local brightText = Color3.fromHSV(hue, 0.45, 1)
+
+		for _, s in ipairs(rainbowStrokes) do
+			if s and s.Parent then
+				s.Color = vivid
+			end
+		end
+
+		titleLabel.TextColor3 = brightText
+		menuIconBtn.TextColor3 = brightText
+		speedLabel.TextColor3 = brightText
+
+		if flying then
+			flyFloatBtn.Text = "ON"
+			flyFloatBtn.TextColor3 = NEON_GREEN
+		else
+			flyFloatBtn.Text = "FLY"
+			flyFloatBtn.TextColor3 = brightText
+		end
+	end)
+end
+
+-- ================== LOGIC BAY ĐỒNG BỘ HEARTBEAT ==================
+local FLY_DISABLED_STATES = {
+	Enum.HumanoidStateType.Climbing,
+	Enum.HumanoidStateType.FallingDown,
+	Enum.HumanoidStateType.Freefall,
+	Enum.HumanoidStateType.GettingUp,
+	Enum.HumanoidStateType.Jumping,
+	Enum.HumanoidStateType.Landed,
+	Enum.HumanoidStateType.Ragdoll,
+	Enum.HumanoidStateType.Running,
+	Enum.HumanoidStateType.RunningNoPhysics,
+	Enum.HumanoidStateType.StrafingNoPhysics,
+	Enum.HumanoidStateType.Swimming,
+}
+
+local function setHumanoidFlyState(hum, enabled)
+	if not hum then return end
+	hum.PlatformStand = enabled
+	hum:SetStateEnabled(Enum.HumanoidStateType.PlatformStanding, true)
+	for _, st in ipairs(FLY_DISABLED_STATES) do
+		hum:SetStateEnabled(st, not enabled)
+	end
+	if not enabled then
+		hum:ChangeState(Enum.HumanoidStateType.GettingUp)
+	end
+end
+
+local function ensureFlyMovers(root)
+	if not bg or bg.Parent ~= root then
+		if bg then pcall(function() bg:Destroy() end) end
+		bg = Instance.new("BodyGyro")
+		bg.Name = "FlyV6_Gyro"
+		bg.P = 9e4
+		bg.MaxTorque = Vector3.new(9e9, 9e9, 9e9)
+		bg.CFrame = root.CFrame
+		bg.Parent = root
+	else
+		bg.P = 9e4
+		bg.MaxTorque = Vector3.new(9e9, 9e9, 9e9)
+	end
+
+	if not bv or bv.Parent ~= root then
+		if bv then pcall(function() bv:Destroy() end) end
+		bv = Instance.new("BodyVelocity")
+		bv.Name = "FlyV6_Vel"
+		bv.MaxForce = Vector3.new(9e9, 9e9, 9e9)
+		bv.Velocity = currentVelocity
+		bv.Parent = root
+	else
+		bv.MaxForce = Vector3.new(9e9, 9e9, 9e9)
+	end
+end
+
+local function stopFly()
+	flying = false
+	currentVelocity = Vector3.zero
+	lockedPos = nil
+	if flyConn then
+		flyConn:Disconnect()
+		flyConn = nil
+	end
+	if bg then pcall(function() bg:Destroy() end) bg = nil end
+	if bv then pcall(function() bv:Destroy() end) bv = nil end
+
+	local chr = player.Character
+	if chr then
+		local hum = chr:FindFirstChildWhichIsA("Humanoid")
+		local root = chr:FindFirstChild("HumanoidRootPart")
+		local animate = chr:FindFirstChild("Animate")
+		if animate and animate:IsA("LocalScript") then
+			animate.Disabled = false
+		end
+		if root then
+			root.AssemblyLinearVelocity = Vector3.zero
+			root.AssemblyAngularVelocity = Vector3.zero
+		end
+		setHumanoidFlyState(hum, false)
+	end
+end
+
+local function startFly()
+	if flying then return end
+	local chr = player.Character
+	if not chr then return end
+	local hum = chr:FindFirstChildWhichIsA("Humanoid")
+	local root = chr:FindFirstChild("HumanoidRootPart")
+	if not hum or not root or hum.Health <= 0 then return end
+
+	flying = true
+	currentVelocity = Vector3.zero
+	lockedPos = root.Position
+
+	local animate = chr:FindFirstChild("Animate")
+	if animate and animate:IsA("LocalScript") then
+		animate.Disabled = true
+	end
+	setHumanoidFlyState(hum, true)
+	ensureFlyMovers(root)
+
+	flyConn = RunService.Heartbeat:Connect(function()
+		if not flying then return end
+
+		if not chr or not chr.Parent then
+			stopFly()
+			return
+		end
+		if not hum or hum.Parent ~= chr then
+			hum = chr:FindFirstChildWhichIsA("Humanoid")
+		end
+		if not root or root.Parent ~= chr then
+			root = chr:FindFirstChild("HumanoidRootPart")
+		end
+		if not hum or not root or hum.Health <= 0 then
+			stopFly()
+			return
+		end
+
+		local cam = workspace.CurrentCamera
+		if not cam then return end
+
+		-- Giữ trạng thái bay nếu skill tự reset PlatformStand / Animate / BodyMover
+		if not hum.PlatformStand then
+			hum.PlatformStand = true
+		end
+		local anim = chr:FindFirstChild("Animate")
+		if anim and anim:IsA("LocalScript") and not anim.Disabled then
+			anim.Disabled = true
+		end
+		ensureFlyMovers(root)
+
+		local camCF = cam.CFrame
+		local moveVec = Vector3.zero
+
+		if not UserInputService:GetFocusedTextBox() then
+			if UserInputService:IsKeyDown(Enum.KeyCode.W) then moveVec += camCF.LookVector end
+			if UserInputService:IsKeyDown(Enum.KeyCode.S) then moveVec -= camCF.LookVector end
+			if UserInputService:IsKeyDown(Enum.KeyCode.D) then moveVec += camCF.RightVector end
+			if UserInputService:IsKeyDown(Enum.KeyCode.A) then moveVec -= camCF.RightVector end
+			if UserInputService:IsKeyDown(Enum.KeyCode.Space) then moveVec += Vector3.new(0, 1, 0) end
+			if UserInputService:IsKeyDown(Enum.KeyCode.LeftControl) then moveVec -= Vector3.new(0, 1, 0) end
+		end
+
+		if moveVec.Magnitude == 0 and hum.MoveDirection.Magnitude > 0.05 then
+			local flatLook = Vector3.new(camCF.LookVector.X, 0, camCF.LookVector.Z)
+			local flatRight = Vector3.new(camCF.RightVector.X, 0, camCF.RightVector.Z)
+			local forwardAmt = (flatLook.Magnitude > 1e-4) and hum.MoveDirection:Dot(flatLook.Unit) or 0
+			local rightAmt = (flatRight.Magnitude > 1e-4) and hum.MoveDirection:Dot(flatRight.Unit) or 0
+			moveVec += (camCF.LookVector * forwardAmt) + (camCF.RightVector * rightAmt)
+		end
+
+		if moveVec.Magnitude > 0.05 then
+			lockedPos = nil
+			local targetSpeed = math.min(BASE_SPEED + (speedLevel - 1) * SPEED_STEP, MAX_SAFE_SPEED)
+			local targetVel = moveVec.Unit * targetSpeed
+			currentVelocity = currentVelocity:Lerp(targetVel, ACCEL_SMOOTH)
+			bv.Velocity = currentVelocity
+		else
+			-- Đứng im tuyệt đối trên không, không bị trôi từ từ
+			currentVelocity = Vector3.zero
+			bv.Velocity = Vector3.zero
+			root.AssemblyLinearVelocity = Vector3.zero
+			root.AssemblyAngularVelocity = Vector3.zero
+			if not lockedPos or (root.Position - lockedPos).Magnitude > 25 then
+				lockedPos = root.Position
+			end
+			root.CFrame = CFrame.new(lockedPos) * camCF.Rotation
+		end
+
+		bg.CFrame = camCF
+	end)
+end
+
+local function toggleFly()
+	if flying then
+		stopFly()
+	else
+		startFly()
+	end
+end
+
+-- ================== KÉO THẢ ĐỘC LẬP ==================
+local function makeDraggable(dragHandle, targetGui, onTap)
+	local pressed = false
+	local moved = false
+	local pressPos, startPos
+
+	dragHandle.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			pressed = true
+			moved = false
+			pressPos = input.Position
+			startPos = targetGui.Position
+		end
+	end)
+
+	dragHandle.InputEnded:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			if pressed and not moved and onTap then
+				onTap()
+			end
+			pressed = false
+		end
+	end)
+
+	return function(input)
+		if pressed and (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
+			local delta = input.Position - pressPos
+			if delta.Magnitude >= 6 then
+				moved = true
+			end
+			if moved then
+				targetGui.Position = UDim2.new(
+					startPos.X.Scale, startPos.X.Offset + delta.X,
+					startPos.Y.Scale, startPos.Y.Offset + delta.Y
+				)
+			end
+		end
+	end
+end
+
+local dragMain = makeDraggable(header, mainFrame, nil)
+local dragMenuIcon = makeDraggable(menuIconBtn, menuIconBtn, function()
+	menuOpen = not menuOpen
+	mainFrame.Visible = menuOpen
+end)
+local dragFlyBtn = makeDraggable(flyFloatBtn, flyFloatBtn, toggleFly)
+
+dragChangeConn = UserInputService.InputChanged:Connect(function(input)
+	dragMain(input)
+	dragMenuIcon(input)
+	dragFlyBtn(input)
+end)
+
+-- ================== SỰ KIỆN NÚT BẤM & PHÍM TẮT ==================
+miniBtn.MouseButton1Click:Connect(function()
+	menuOpen = false
+	mainFrame.Visible = false
+end)
+
+toggleFlyBtnVis.MouseButton1Click:Connect(function()
+	showFlyBtn = not showFlyBtn
+	flyFloatBtn.Visible = showFlyBtn
+	if showFlyBtn then
+		toggleFlyBtnVis.Text = "NÚT FLY: HIỆN"
+		toggleFlyBtnVis.TextColor3 = NEON_GREEN
+	else
+		toggleFlyBtnVis.Text = "NÚT FLY: ẨN"
+		toggleFlyBtnVis.TextColor3 = TEXT_WHITE
+	end
+end)
+
+plusBtn.MouseButton1Click:Connect(function()
+	speedLevel += 1
+	speedLabel.Text = "SPD: " .. tostring(speedLevel)
+end)
+
+minusBtn.MouseButton1Click:Connect(function()
+	if speedLevel <= 1 then
+		speedLabel.Text = "MIN: 1"
+		task.delay(0.8, function()
+			if speedLabel and speedLabel.Parent then
+				speedLabel.Text = "SPD: " .. tostring(speedLevel)
+			end
+		end)
+		return
+	end
+	speedLevel -= 1
+	speedLabel.Text = "SPD: " .. tostring(speedLevel)
+end)
+
+keybindBtn.MouseButton1Click:Connect(function()
+	waitingForKey = true
+	keybindBtn.Text = "NHẤN PHÍM..."
+	keybindBtn.TextColor3 = NEON_YELLOW
+end)
+
+inputConn = UserInputService.InputBegan:Connect(function(input, gameProcessed)
+	if waitingForKey then
+		if input.UserInputType == Enum.UserInputType.Keyboard then
+			if input.KeyCode ~= Enum.KeyCode.Escape and input.KeyCode ~= Enum.KeyCode.Unknown then
+				toggleKey = input.KeyCode
+			end
+			waitingForKey = false
+			keybindBtn.Text = "KEY (PC): " .. toggleKey.Name
+			keybindBtn.TextColor3 = TEXT_WHITE
+		end
+		return
+	end
+
+	if gameProcessed or UserInputService:GetFocusedTextBox() then return end
+	if input.UserInputType == Enum.UserInputType.Keyboard and input.KeyCode == toggleKey then
+		toggleFly()
+	end
+end)
+
+charConn = player.CharacterAdded:Connect(function()
+	if flying then
+		stopFly()
+	end
+end)
+
+local function isValidTargetModel(model, myRoot)
+	if not model or not model.Parent then return nil, math.huge end
+	local hum = model:FindFirstChildWhichIsA("Humanoid")
+	local hrp = model:FindFirstChild("HumanoidRootPart")
+	if not hum or not hrp or hum.Health <= 0 then return nil, math.huge end
+	local dist = (hrp.Position - myRoot.Position).Magnitude
+	if dist > aimRange then return nil, math.huge end
+	return hrp, dist
+end
+
+local function getNearestTarget()
+	local chr = player.Character
+	if not chr or not chr.Parent then return nil, nil end
+	local myRoot = chr:FindFirstChild("HumanoidRootPart")
+	if not myRoot then return nil, nil end
+
+	local bestRoot = nil
+	local bestDist = aimRange
+
+	-- 1. Aim Player (nếu bật AIM PLAYER)
+	if aimPlayer then
+		for _, plr in ipairs(Players:GetPlayers()) do
+			if plr ~= player then
+				local sameMarineTeam = player.Team and plr.Team and player.Team.Name == "Marines" and plr.Team.Name == "Marines"
+				if not sameMarineTeam and plr.Character then
+					local hrp, dist = isValidTargetModel(plr.Character, myRoot)
+					if hrp and dist < bestDist then
+						bestDist = dist
+						bestRoot = hrp
+					end
+				end
+			end
+		end
+	end
+
+	-- 2. Aim Quái / Boss (nếu bật AIM QUÁI)
+	if aimNpc then
+		local enemies = workspace:FindFirstChild("Enemies")
+		if enemies then
+			for _, npc in ipairs(enemies:GetChildren()) do
+				local hrp, dist = isValidTargetModel(npc, myRoot)
+				if hrp and dist < bestDist then
+					bestDist = dist
+					bestRoot = hrp
+				end
+			end
+		end
+	end
+
+	if not bestRoot then return nil, nil end
+	local vel = bestRoot.AssemblyLinearVelocity
+	local lead = vel * math.min(bestDist / 1000, 0.12)
+	if lead.Magnitude > 6 then
+		lead = lead.Unit * 6
+	end
+	local predPos = bestRoot.Position + lead
+	return bestRoot, predPos, myRoot
+end
+
+local function isHoldingGun(chr)
+	if not chr then return false, nil end
+	local tool = chr:FindFirstChildOfClass("Tool")
+	if not tool then return false, nil end
+	local wt = tool:GetAttribute("WeaponType")
+	if wt == "Gun" or tool.ToolTip == "Gun" then
+		return true, tool
+	end
+	local lowerName = string.lower(tool.Name)
+	if string.find(lowerName, "gun", 1, true)
+		or string.find(lowerName, "rifle", 1, true)
+		or string.find(lowerName, "bow", 1, true)
+		or string.find(lowerName, "guitar", 1, true)
+		or string.find(lowerName, "kabucha", 1, true)
+		or string.find(lowerName, "slingshot", 1, true)
+		or string.find(lowerName, "cannon", 1, true)
+		or string.find(lowerName, "blaster", 1, true) then
+		return true, tool
+	end
+	return false, tool
+end
+
+local cachedTargetPart = nil
+local cachedAimPos = nil
+local cachedMyPos = nil
+local cachedCam = nil
+local cachedCamPos = nil
+local cachedHoldingGun = false
+local cachedToolRemotes = {}
+
+aimConn = RunService.Heartbeat:Connect(function()
+	local active = (aimPlayer or aimNpc)
+	if not active then
+		cachedTargetPart = nil
+		cachedAimPos = nil
+		cachedMyPos = nil
+		cachedCam = nil
+		cachedCamPos = nil
+		cachedHoldingGun = false
+		cachedToolRemotes = {}
+		return
+	end
+
+	local cam = workspace.CurrentCamera
+	cachedCam = cam
+	cachedCamPos = cam and cam.CFrame.Position or nil
+
+	local chr = player.Character
+	local holdingGun, tool = isHoldingGun(chr)
+	cachedHoldingGun = (holdingGun == true)
+
+	local newRemotes = {}
+	if holdingGun and tool then
+		for _, desc in ipairs(tool:GetDescendants()) do
+			if desc:IsA("RemoteEvent") or desc:IsA("RemoteFunction") then
+				newRemotes[desc] = true
+			end
+		end
+	end
+	cachedToolRemotes = newRemotes
+
+	if not cachedHoldingGun then
+		cachedTargetPart = nil
+		cachedAimPos = nil
+		cachedMyPos = nil
+		return
+	end
+
+	local targetPart, predPos, myRoot = getNearestTarget()
+	if targetPart and predPos and myRoot then
+		cachedTargetPart = targetPart
+		cachedAimPos = predPos
+		cachedMyPos = myRoot.Position
+	else
+		cachedTargetPart = nil
+		cachedAimPos = nil
+		cachedMyPos = nil
+	end
+end)
+
+local function patchAimValue(v, aimPos, myPos)
+	local t = typeof(v)
+	if t == "Vector3" then
+		if v.Magnitude <= 1.05 and v.Magnitude > 0.01 then
+			return (aimPos - myPos).Unit, true
+		elseif v.Magnitude > 1.05 and (v - myPos).Magnitude < 3000 then
+			return aimPos, true
+		end
+	elseif t == "CFrame" then
+		if (v.Position - myPos).Magnitude < 3000 then
+			return CFrame.new(aimPos), true
+		end
+	elseif t == "table" then
+		local changed = false
+		for k, sub in pairs(v) do
+			local st = typeof(sub)
+			if st == "Vector3" then
+				if sub.Magnitude <= 1.05 and sub.Magnitude > 0.01 then
+					v[k] = (aimPos - myPos).Unit
+					changed = true
+				elseif sub.Magnitude > 1.05 and (sub - myPos).Magnitude < 3000 then
+					v[k] = aimPos
+					changed = true
+				end
+			elseif st == "CFrame" and (sub.Position - myPos).Magnitude < 3000 then
+				v[k] = CFrame.new(aimPos)
+				changed = true
+			end
+		end
+		return v, changed
+	end
+	return v, false
+end
+
+local silentHooksInstalled = false
+local function setupSilentAimHooks()
+	if silentHooksInstalled then return true end
+	if not hookmetamethod or not getnamecallmethod or not newcclosure then
+		return false
+	end
+
+	local ok = pcall(function()
+		local mouse = player:GetMouse()
+
+		local oldIndex
+		oldIndex = hookmetamethod(game, "__index", newcclosure(function(self, key)
+			if (aimPlayer or aimNpc) and cachedHoldingGun and cachedAimPos and self == mouse and (not checkcaller or not checkcaller()) then
+				if key == "Hit" then
+					return CFrame.new(cachedAimPos)
+				elseif key == "Target" and cachedTargetPart then
+					return cachedTargetPart
+				elseif key == "Origin" and cachedCamPos then
+					return CFrame.new(cachedCamPos)
+				elseif key == "UnitRay" and cachedCamPos then
+					return Ray.new(cachedCamPos, (cachedAimPos - cachedCamPos).Unit)
+				end
+			end
+			return oldIndex(self, key)
+		end))
+
+		local oldNamecall
+		oldNamecall = hookmetamethod(game, "__namecall", newcclosure(function(self, ...)
+			if (aimPlayer or aimNpc) and cachedHoldingGun and cachedAimPos and (not checkcaller or not checkcaller()) then
+				local method = getnamecallmethod()
+				if cachedCam and cachedCamPos and self == cachedCam and (method == "ViewportPointToRay" or method == "ScreenPointToRay") then
+					return Ray.new(cachedCamPos, (cachedAimPos - cachedCamPos).Unit)
+				end
+
+				if cachedToolRemotes[self] == true and cachedMyPos and (method == "FireServer" or method == "InvokeServer") then
+					local n = select("#", ...)
+					local args = {...}
+					local changed = false
+					for i = 1, n do
+						local nv, ch = patchAimValue(args[i], cachedAimPos, cachedMyPos)
+						if ch then
+							args[i] = nv
+							changed = true
+						end
+					end
+					if changed then
+						return oldNamecall(self, table.unpack(args, 1, n))
+					end
+				end
+			end
+			return oldNamecall(self, ...)
+		end))
+	end)
+
+	silentHooksInstalled = ok
+	return ok
+end
+
+rangePlusBtn.MouseButton1Click:Connect(function()
+	aimRange = math.min(aimRange + 50, 1000)
+	rangeLabel.Text = "TẦM: " .. tostring(aimRange)
+end)
+
+rangeMinusBtn.MouseButton1Click:Connect(function()
+	aimRange = math.max(aimRange - 50, 100)
+	rangeLabel.Text = "TẦM: " .. tostring(aimRange)
+end)
+
+aimPlayerBtn.MouseButton1Click:Connect(function()
+	if not aimPlayer then
+		local ok = setupSilentAimHooks()
+		if not ok then
+			notify("Fly V6 • Silent Aim", "Executor không hỗ trợ hookmetamethod!", 4)
+			return
+		end
+	end
+	aimPlayer = not aimPlayer
+	if aimPlayer then
+		aimPlayerBtn.Text = "AIM PLAYER: BẬT"
+		aimPlayerBtn.TextColor3 = NEON_GREEN
+	else
+		aimPlayerBtn.Text = "AIM PLAYER: TẮT"
+		aimPlayerBtn.TextColor3 = TEXT_WHITE
+	end
+end)
+
+aimNpcBtn.MouseButton1Click:Connect(function()
+	if not aimNpc then
+		local ok = setupSilentAimHooks()
+		if not ok then
+			notify("Fly V6 • Silent Aim", "Executor không hỗ trợ hookmetamethod!", 4)
+			return
+		end
+	end
+	aimNpc = not aimNpc
+	if aimNpc then
+		aimNpcBtn.Text = "AIM QUÁI: BẬT"
+		aimNpcBtn.TextColor3 = NEON_GREEN
+	else
+		aimNpcBtn.Text = "AIM QUÁI: TẮT"
+		aimNpcBtn.TextColor3 = TEXT_WHITE
+	end
+end)
+
+screenGui.Destroying:Connect(function()
+	aimPlayer = false
+	aimNpc = false
+	stopFly()
+	if aimConn then aimConn:Disconnect() end
+	if charConn then charConn:Disconnect() end
+	if inputConn then inputConn:Disconnect() end
+	if dragChangeConn then dragChangeConn:Disconnect() end
+	if rainbowConn then rainbowConn:Disconnect() end
+end)
+
+notify("Fly V6 • Rainbow", "Phím tắt PC: " .. toggleKey.Name .. " | by D_Thuan", 5)
